@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="InVibe, a Digital Cultures presentation in progress."><meta name="robots" content="noindex,nofollow">
+<title>InVibe</title>
+<style>
+:root{--paper:#eeece5;--ink:#181813;--acid:#e9fc61;--pink:#f23c89;--rule:#24241d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:3px solid #971247;outline-offset:5px} .skip{position:absolute;top:.6rem;left:1rem;padding:.5rem;background:#fff;transform:translateY(-150%);z-index:2}.skip:focus{transform:none}
+.wrap{width:min(100% - 2.5rem,86rem);margin:auto}.meta,.nav,.tag,.n,.foot{font:700 .75rem/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+header{border-bottom:1px solid var(--rule)}header .wrap{min-height:4.4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.mark{font:700 1.45rem Georgia,serif;text-decoration:none}.mark span{display:inline-block;width:.52em;height:.52em;margin-right:.4em;background:var(--pink);border-radius:50%}.nav{display:flex;gap:clamp(.65rem,2vw,1.7rem);flex-wrap:wrap}.nav a{text-decoration:none;text-underline-offset:.3rem}.nav a:hover{text-decoration:underline}
+.hero{padding:clamp(1.5rem,5vw,5rem) 0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:clamp(.8rem,4vw,4.2rem)}.art{margin:0;min-width:0}.art svg{display:block;width:100%;height:auto;overflow:visible}.art figcaption{width:max-content;max-width:100%;background:var(--ink);color:var(--paper);padding:.45rem .8rem;margin:0 auto;transform:rotate(-3deg)}
+.hero-copy{padding:.5rem 0}.tag{display:inline-block;background:var(--acid);border:1px solid var(--ink);padding:.42rem .62rem;transform:rotate(-3deg)}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:.94;letter-spacing:-.062em}h1{font-size:clamp(5rem,11vw,11rem);margin:.17em 0 .15em}h2{font-size:clamp(2.45rem,6vw,5.3rem);margin:.16em 0 .28em}p{max-width:39ch}.intro{font:clamp(1.15rem,2.2vw,1.65rem)/1.3 Georgia,serif}.button{display:inline-flex;gap:.8rem;align-items:center;min-height:44px;margin-top:.6rem;padding:.55rem .85rem;background:var(--acid);border:1px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none}.button:hover{background:#fff}.button span{font-size:1.35em}
+section{scroll-margin-top:1.5rem}.sequence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)}.panel{padding:clamp(1.3rem,4vw,3.6rem);border-bottom:1px solid var(--ink);min-width:0;position:relative}.panel:nth-child(odd){border-right:1px solid var(--ink)}.panel:first-child{background:#e6e2d8}.panel:nth-child(4){background:var(--acid)}.slot{min-height:5rem;margin:1.3rem 0 0;padding:1rem;border:1px dashed var(--ink);background:#fcfaf3;display:grid;align-content:center}.slot strong{font-size:.86rem}.slot small{font-size:.8rem}.n{background:var(--ink);color:white;display:inline-block;padding:.36rem .55rem;transform:rotate(-4deg)}.panel:nth-child(2) .n{background:var(--pink);color:var(--ink)}.foot{display:flex;justify-content:space-between;gap:1rem;padding:1.6rem 0}.foot a{text-underline-offset:.3rem}
+@media(max-width:660px){.hero{grid-template-columns:1fr}.hero-copy{grid-row:1}.hero h1{font-size:clamp(4.6rem,18vw,7.4rem)}.art svg{max-height:25rem}.sequence{grid-template-columns:1fr}.panel:nth-child(odd){border-right:0}.nav{letter-spacing:.06em}.foot{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.nav,.button,.foot a,.skip{display:none}.hero{padding:1rem 0;grid-template-columns:1fr 1fr}.art svg{max-height:2.5in}h1{font-size:70pt}.panel{break-inside:avoid}body{background:#fff}}
+</style></head>
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="mark" href="#top"><span></span>InVibe</a><nav class="nav" aria-label="Presentation"><a href="#hook">Opening</a><a href="#findings">Findings</a><a href="#actions">Actions</a><a href="#references">Sources</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="hero"><figure class="art">
+<svg viewBox="0 0 620 520" role="img" aria-labelledby="collage-title" xmlns="http://www.w3.org/2000/svg">
+<title id="collage-title">Collage of a vintage computer, a wireframe shape, and neon cut-paper rays</title>
+<defs>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#181813" opacity=".43"/></pattern>
+  <linearGradient id="plastic" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f9f6e9"/><stop offset=".62" stop-color="#d4cfc0"/><stop offset="1" stop-color="#a7a28e"/></linearGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".57" numOctaves="3" stitchTiles="stitch"/></filter>
+  <clipPath id="tear"><path d="M68 95 559 65 567 104 552 127 571 153 559 184 582 237 574 273 591 300 582 340 598 368 578 415 592 431 102 460 91 441 107 420 86 392 92 366 74 341 86 304 64 281 80 247 61 215 73 180 57 151Z"/></clipPath>
+</defs>
+<g clip-path="url(#tear)"><rect width="620" height="520" fill="#d9d6ce"/><rect width="620" height="520" filter="url(#grain)" opacity=".19"/><path d="M93 116 133 157l-12 47 37 34-12 41 44 27 18 55 37 46m262-313-28 53 20 53-41 39 23 80 48 53m-416-4 43-39 7-65" fill="none" stroke="#878377" opacity=".75"/><circle cx="483" cy="347" r="145" fill="url(#dots)"/></g>
+<path d="m301 310-240-48 13-59 230 85Zm8-21-194-131 46-52 177 176Zm22-13L264 64l62-17 31 227Zm27 3 50-221 64 23-80 207Zm30 25 158-166 44 45-180 154Zm18 20 187-55 13 58-202 24Z" fill="#e9fc61"/>
+<g transform="rotate(12 470 174)"><path d="m461 101 17 35 40-5-23 33 17 38-40-13-32 28 1-43-35-22 40-10Z" fill="#f23c89" stroke="#181813" stroke-width="2"/><path d="m458 150 22 14-22 15z" fill="#181813"/></g>
+<g transform="rotate(-8 290 318)">
+<path d="m173 195 207-12 49 39v153l-39 29-224-5-21-26V225Z" fill="#181813" opacity=".27" transform="translate(12 15)"/>
+<path d="m167 187 208-12 51 40v154l-39 31-226-5-21-26V218Z" fill="url(#plastic)" stroke="#181813" stroke-width="3"/>
+<path d="m375 175 51 40v154l-39 31 3-179Z" fill="#b1ab96" stroke="#181813" stroke-width="2"/>
+<rect x="157" y="208" width="219" height="161" rx="22" fill="#292a24" stroke="#181813" stroke-width="2"/>
+<rect x="172" y="221" width="188" height="135" rx="13" fill="#33433e"/>
+<g stroke="#b4e9bc" stroke-width="1.4" fill="none"><path d="m264 236 58 33-11 50-47 26-48-26-10-50Z M264 236v109m-58-76 105 50m11-50-106 50m-10-50 58 23 58-23m-58 23-48 27m48-27 47 27"/><path d="M186 243h17m-17 8h10m131 83h16m-10-9h10"/></g>
+<path d="M405 253v64m8-62v58" stroke="#292a24" stroke-width="2"/><circle cx="359" cy="381" r="5" fill="#f23c89" stroke="#181813"/><path d="m155 400 207-2 72 36-28 14-270-2-31-17Z" fill="#d9d2bf" stroke="#181813" stroke-width="3"/><path d="m164 413 184-2 35 13-246-1Z" fill="url(#dots)" stroke="#181813"/>
+</g>
+<path d="M77 355c-28 12-22 30-3 35 21 5 44-20 61-12m-25-18 25 18-24 12" fill="none" stroke="#b61a5d" stroke-width="5" stroke-linecap="round"/>
+<g transform="rotate(10 487 399)"><path d="M442 375h103v46H442l7-10-7-8 7-8-7-10Z" fill="#fcfaf3" stroke="#181813" stroke-width="1.5"/><circle cx="494" cy="398" r="15" fill="none" stroke="#181813" stroke-width="2"/><path d="M494 388v20m-10-10h20" stroke="#181813" stroke-width="2"/></g>
+</svg><figcaption class="meta">Illustration · work in progress</figcaption></figure>
+<div class="hero-copy"><span class="tag">Digital Cultures · Final presentation</span><h1>InVibe</h1><p class="intro">A five-minute presentation about creative software, games, and the communities that gather around them.</p><a class="button" href="#hook">View the outline <span aria-hidden="true">↘</span></a></div></div>
+<div class="sequence">
+<section class="panel" id="hook"><span class="n">01 / Opening</span><h2>Opening</h2><p>Introduce the question and why it matters.</p><div class="slot"><strong>Opening visual placeholder</strong><small>No video embedded.</small></div></section>
+<section class="panel" id="findings"><span class="n">02 / Evidence</span><h2>Findings</h2><p>Make room for one or two findings and their evidence.</p><div class="slot"><strong>Finding and supporting source</strong><small>Evidence, visual, or example goes here.</small></div></section>
+<section class="panel" id="actions"><span class="n">03 / Next steps</span><h2>Action plan</h2><p>Separate what I can do from what I’d recommend to others.</p><div class="slot"><strong>My actions · Suggestions for others</strong><small>One or two in each category.</small></div></section>
+<section class="panel" id="references"><span class="n">04 / Reading</span><h2>References</h2><p>Keep sources visible for anyone who wants to read more.</p><div class="slot"><strong>Reference list placeholder</strong><small>Full citations and links go here.</small></div></section>
+</div>
+</main><footer class="wrap foot"><span>InVibe · Presentation draft</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
