@@ -1,6 +1,6 @@
 # InVibe
 
-A static placeholder for the Digital Cultures final presentation. The collage is original inline SVG; no assets, external scripts or dependencies are required. Edit `public/index.html` to replace the opening visual, findings, actions and references. No final project copy or video has been embedded.
+A static placeholder for the Digital Cultures final presentation. The cover and section illustrations are stored in `public/art/`. The page has no external scripts or dependencies. Edit `public/index.html` to replace the opening visual, findings, actions and references. No final project copy or video has been embedded.
 
 ### Local preview
 
