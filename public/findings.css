@@ -39,6 +39,14 @@
 .case-study + .case-study { margin-top: 1.25rem; }
 .case-study p { margin: .6rem 0 0; }
 
+.findings-forecast {
+  margin-top: clamp(1.6rem, 4vw, 3rem);
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.findings-forecast p { margin: .55rem 0 0; }
+
 .brick-rally {
   background: #e6e2d8;
   border: 1px solid var(--ink);
