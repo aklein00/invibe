@@ -36,6 +36,7 @@
   padding-top: 1rem;
 }
 
+.case-study + .case-study { margin-top: 1.25rem; }
 .case-study p { margin: .6rem 0 0; }
 
 .brick-rally {
