@@ -1,16 +1,3 @@
-.findings-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: .5rem 1.5rem;
-  margin-bottom: .75rem;
-}
-
-.findings-heading h2 { margin-bottom: 0; }
-.opening-link { background: transparent; box-shadow: 3px 3px 0 var(--ink); }
-.opening-link:hover { background: var(--acid); }
-
 .findings-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
