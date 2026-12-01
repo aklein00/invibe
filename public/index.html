@@ -5,6 +5,8 @@
 <meta name="description" content="Vibecoding for Community, a Digital Cultures presentation in progress."><meta name="robots" content="noindex,nofollow">
 <title>Vibecoding for Community</title>
 <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+<link rel="stylesheet" href="/findings.css">
+<script src="/brick-rally.js" defer></script>
 <style>
 :root{--paper:#eeece5;--ink:#181813;--acid:#e9fc61;--pink:#f23c89;--rule:#24241d}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:3px solid #971247;outline-offset:5px} .skip{position:absolute;top:.6rem;left:1rem;padding:.5rem;background:#fff;transform:translateY(-150%);z-index:2}.skip:focus{transform:none}
@@ -13,13 +15,13 @@ header{border-bottom:1px solid var(--rule)}header .wrap{min-height:4.4rem;displa
 .hero{padding:clamp(1.5rem,5vw,5rem) 0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:clamp(.8rem,4vw,4.2rem)}.art{margin:0;min-width:0}.art img{display:block;width:100%;height:auto;object-fit:contain}.section-art{display:block;width:100%;max-width:24rem;height:auto;margin:1.25rem 0}
 .hero-copy{padding:.5rem 0}.tag{display:inline-block;background:var(--acid);border:1px solid var(--ink);padding:.42rem .62rem;transform:rotate(-3deg)}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:.94;letter-spacing:-.062em}h1{font-size:clamp(2.5rem,5.55vw,5.9rem);margin:.17em 0 .15em}h2{font-size:clamp(2.45rem,6vw,5.3rem);margin:.16em 0 .28em}p{max-width:39ch}.intro{font:clamp(1.15rem,2.2vw,1.65rem)/1.3 Georgia,serif}.button{display:inline-flex;gap:.8rem;align-items:center;min-height:44px;margin-top:.6rem;padding:.55rem .85rem;background:var(--acid);border:1px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none}.button:hover{background:#fff}.button span{font-size:1.35em}
 section{scroll-margin-top:1.5rem}.sequence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)}.panel{padding:clamp(1.3rem,4vw,3.6rem);border-bottom:1px solid var(--ink);min-width:0;position:relative}.panel:first-child{background:#e6e2d8}.panel:nth-child(4){background:var(--acid)}.slot{min-height:5rem;margin:1.3rem 0 0;padding:1rem;border:1px dashed var(--ink);background:#fcfaf3;display:grid;align-content:center}.slot strong{font-size:.86rem}.slot small{font-size:.8rem}.n{background:var(--ink);color:white;display:inline-block;padding:.36rem .55rem;transform:rotate(-4deg)}.panel:nth-child(2) .n{background:var(--pink);color:var(--ink)}.foot{display:flex;justify-content:space-between;gap:1rem;padding:1.6rem 0}.foot a{text-underline-offset:.3rem}
-.opening,#references{grid-column:1 / -1}
+.opening,#findings{grid-column:1 / -1}
 .opening-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(1.5rem,4vw,3.5rem)}
 .opening-copy h3{margin:0 0 .65rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
 .opening-copy p{margin:0;max-width:58ch}.opening-copy .question{font:clamp(1.4rem,2.45vw,2.1rem)/1.2 Georgia,serif}
 .opening-thesis{border-left:1px solid var(--rule);padding-left:clamp(1rem,3vw,2.5rem)}
-#findings{border-right:1px solid var(--ink)}
-@media(max-width:660px){.hero{grid-template-columns:1fr}.hero-copy{grid-row:1}.hero h1{font-size:clamp(2.6rem,10.2vw,4.5rem)}.art img{max-height:25rem}.sequence,.opening-copy{grid-template-columns:1fr}#findings{border-right:0}.opening-thesis{border-left:0;border-top:1px solid var(--rule);padding:1.5rem 0 0}.nav{letter-spacing:.06em}.foot{flex-wrap:wrap}}
+#actions{border-right:1px solid var(--ink)}
+@media(max-width:660px){.hero{grid-template-columns:1fr}.hero-copy{grid-row:1}.hero h1{font-size:clamp(2.6rem,10.2vw,4.5rem)}.art img{max-height:25rem}.sequence,.opening-copy{grid-template-columns:1fr}#actions{border-right:0}.opening-thesis{border-left:0;border-top:1px solid var(--rule);padding:1.5rem 0 0}.nav{letter-spacing:.06em}.foot{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.nav,.button,.foot a,.skip{display:none}.hero{padding:1rem 0;grid-template-columns:1fr 1fr}.art img{max-height:2.5in}h1{font-size:37pt}.panel{break-inside:avoid}body{background:#fff}}
 </style></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
@@ -43,9 +45,87 @@ section{scroll-margin-top:1.5rem}.sequence{display:grid;grid-template-columns:re
     </div>
   </div>
 </section>
-<section class="panel" id="findings"><span class="n">02 / Evidence</span><h2>Findings</h2><p>Make room for one or two findings and their evidence.</p><img class="section-art" src="/art/your-turn.webp" width="712" height="724" loading="lazy" alt="One player passes a controller with a pink star to another."><div class="slot"><strong>Finding and supporting source</strong><small>Evidence, visual, or example goes here.</small></div></section>
+<section class="panel findings" id="findings">
+  <span class="n">02 / Evidence</span>
+  <div class="findings-heading">
+    <h2>Findings</h2>
+    <a class="button opening-link" href="#hook"><span aria-hidden="true">↑</span> Back to Opening</a>
+  </div>
+  <div class="findings-layout">
+    <div>
+      <p class="findings-lede">A community can shape what happens inside a digital space. Running that space also means deciding who sets the rules, maintains the tools, and keeps a copy of what people contribute.</p>
+      <article class="case-study">
+        <h3>Flickr Commons · 2008</h3>
+        <p>The Library of Congress put archival photographs on Flickr and invited the public to add context. People supplied names, places, and dates. Library staff checked those contributions and used them to update more than 500 catalog records during the pilot.</p>
+        <p><strong>What it shows.</strong> Flickr gave the public a place to contribute, and the Library had a process for checking and preserving what people found. The discoveries could carry forward in the Library’s own catalog. <a href="#source-flickr">Library of Congress pilot report</a></p>
+      </article>
+      <article class="case-study">
+        <h3>Ushahidi · Kenya, 2008</h3>
+        <p>After Kenya’s disputed 2007 election, citizen journalists and developers built a map that gathered reports of post-election violence. The team then rebuilt the software as an open-source tool that other groups could adapt.</p>
+        <p><strong>What it shows.</strong> A group could bring local reports together around a problem it chose. For later election-monitoring projects, Ushahidi worked with partner organizations and recruited and trained volunteers to process reports. Keeping the project going took people and coordination alongside code. <a href="#source-ushahidi">Ushahidi’s account</a></p>
+      </article>
+    </div>
+    <aside class="brick-rally" aria-labelledby="brick-title">
+      <img class="brick-art" src="/art/your-turn.webp" width="712" height="724" loading="lazy" alt="" />
+      <h3 id="brick-title">Brick Rally</h3>
+      <p id="brick-help">Clear the wall with the paddle. Use <kbd>←</kbd> and <kbd>→</kbd>, drag on the board, or use the buttons.</p>
+      <div class="brick-hud" role="group" aria-label="Game score">
+        <span>Bricks <strong id="brick-count">0 / 24</strong></span>
+        <span>Balls <strong id="brick-lives">3</strong></span>
+      </div>
+      <canvas id="brick-board" width="360" height="230" tabindex="0" aria-label="Brick Rally game board" aria-describedby="brick-help">Brick Rally requires a browser that supports canvas.</canvas>
+      <div class="brick-controls">
+        <button type="button" data-move="-1" aria-label="Move paddle left" disabled>←</button>
+        <button type="button" data-move="1" aria-label="Move paddle right" disabled>→</button>
+        <button id="brick-play" type="button" disabled>Play</button>
+        <button id="brick-reset" type="button" disabled>Reset</button>
+      </div>
+      <p id="brick-status" role="status">Ready to play.</p>
+      <p class="brick-prompt">If your group ran this game, who would get to change a rule, and how would you decide which version to share?</p>
+    </aside>
+  </div>
+  <div class="platform-examples">
+    <h3>What people make on platforms</h3>
+    <div class="platform-grid">
+      <article class="platform-card">
+        <img src="/art/youtube-remix.webp" width="768" height="512" loading="lazy" alt="A hand moving a frame from one video strip into another." />
+        <h4>YouTube</h4>
+        <p>Shorts creators remix eligible clips and sounds. YouTube credits the source and applies limits based on rights and the source creator’s settings. <a href="#source-youtube">Shorts remix guide</a></p>
+      </article>
+      <article class="platform-card">
+        <img src="/art/flickr-commons.webp" width="768" height="512" loading="lazy" alt="A collage of a hand adding a paper tag to an imagined archival street scene." />
+        <h4>Flickr</h4>
+        <p>People tag and discuss photographs. In the Commons pilot, Library staff decided which discoveries to record in the catalog. <a href="#source-flickr">Flickr pilot report</a></p>
+      </article>
+      <article class="platform-card">
+        <img src="/art/steam-workshop.webp" width="768" height="512" loading="lazy" alt="A hand places a new tile in a modular game map." />
+        <h4>Steam Workshop</h4>
+        <p>Players share mods and maps for games that support Workshop. Game developers choose whether to let players share directly or curate submissions. <a href="#source-steam">Workshop documentation</a></p>
+      </article>
+      <article class="platform-card">
+        <img src="/art/roblox-studio.webp" width="768" height="512" loading="lazy" alt="Two block figures build a floating platform together." />
+        <h4>Roblox</h4>
+        <p>Teams can build experiences together in Studio. Roblox sets the requirements for making them public. <a href="#source-roblox">Roblox Creator Hub</a></p>
+      </article>
+    </div>
+  </div>
+  <div class="findings-takeaway">
+    <h3>What this suggests for vibe coding</h3>
+    <p>AI assistance could make an initial build easier. To carry that creative freedom forward, a group also needs a way to make decisions, keep its work, and share the work of running the space. Before choosing where to build, ask who can change the rules, who maintains the space, and what the group can take with it if it moves.</p>
+  </div>
+</section>
 <section class="panel" id="actions"><span class="n">03 / Next steps</span><h2>Action plan</h2><p>Separate what I can do from what I’d recommend to others.</p><img class="section-art" src="/art/take-a-tab.webp" width="723" height="724" loading="lazy" alt="Neighbors pin up a game-night flyer and take a tear-off invitation."><div class="slot"><strong>My actions · Suggestions for others</strong><small>One or two in each category.</small></div></section>
-<section class="panel" id="references"><span class="n">04 / Reading</span><h2>References</h2><p>Keep sources visible for anyone who wants to read more.</p><div class="slot"><strong>Reference list placeholder</strong><small>Full citations and links go here.</small></div></section>
+<section class="panel" id="references">
+  <span class="n">04 / Reading</span>
+  <h2>References</h2>
+  <ul class="references-list">
+    <li id="source-flickr">Springer, Michelle, et al. (2008). <a href="https://tile.loc.gov/storage-services/master/pnp/ppbd/11500/11581.pdf"><cite>For the Common Good: The Library of Congress Flickr Pilot Project</cite></a> (PDF). Library of Congress.</li>
+    <li id="source-ushahidi">Hersman, Erik. (2009). <a href="https://www.ushahidi.com/about/blog/ushahidi-1-year-later"><cite>Ushahidi – 1 Year Later</cite></a>. Lungati, Angela Oduor. (2018). <a href="https://www.ushahidi.com/about/blog/elections-are-important-to-ushahidi/"><cite>Elections Are Important to Ushahidi</cite></a>.</li>
+    <li id="source-youtube">YouTube Help. <a href="https://support.google.com/youtube/answer/10623810?hl=en"><cite>Create YouTube Shorts with remixed content</cite></a>.</li>
+    <li id="source-steam">Valve. <a href="https://partner.steamgames.com/doc/features/workshop"><cite>Steam Workshop</cite></a>. Steamworks Documentation.</li>
+    <li id="source-roblox">Roblox. <a href="https://create.roblox.com/docs/studio"><cite>Roblox Studio</cite></a> and <a href="https://create.roblox.com/docs/production/publishing/publish-games-and-places"><cite>Create and publish games and places</cite></a>. Creator Hub.</li>
+  </ul>
+</section>
 </div>
 </main><footer class="wrap foot"><span>InVibe · Presentation draft</span><a href="#top">Back to top ↑</a></footer>
 </body></html>
