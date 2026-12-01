@@ -6,7 +6,7 @@
 <title>Vibecoding for Community</title>
 <link rel="icon" type="image/svg+xml" sizes="any" href="./favicon.svg">
 <link rel="stylesheet" href="./findings.css">
-<script src="./brick-rally.js" defer></script>
+<script src="./community-monitor.js" defer></script>
 <style>
 :root{--paper:#eeece5;--ink:#181813;--acid:#e9fc61;--pink:#f23c89;--rule:#24241d}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:3px solid #971247;outline-offset:5px} .skip{position:absolute;top:.6rem;left:1rem;padding:.5rem;background:#fff;transform:translateY(-150%);z-index:2}.skip:focus{transform:none}
@@ -100,23 +100,10 @@ section{scroll-margin-top:1.5rem}.sequence{border-top:1px solid var(--ink)}.pane
         <p>Spotify later made on-demand listening into a licensed streaming business. The two models raise a question for software makers. When a new way of sharing catches on, who ends up running the service that people rely on?</p>
       </article>
     </div>
-    <aside class="brick-rally" id="brick-rally" aria-labelledby="brick-title">
-      <img class="brick-art" src="./art/your-turn.webp" width="712" height="724" loading="lazy" alt="" />
-      <h3 id="brick-title">Interactive illustration</h3>
-      <p id="brick-help">Clear the wall with the paddle. Use <kbd>←</kbd> and <kbd>→</kbd>, drag on the board, or use the buttons.</p>
-      <div class="brick-hud" role="group" aria-label="Game score">
-        <span>Bricks <strong id="brick-count">0 / 24</strong></span>
-        <span>Balls <strong id="brick-lives">3</strong></span>
-      </div>
-      <canvas id="brick-board" width="360" height="230" tabindex="0" aria-label="Interactive paddle and ball illustration" aria-describedby="brick-help">Use a browser with canvas support to interact with the illustration.</canvas>
-      <div class="brick-controls">
-        <button type="button" data-move="-1" aria-label="Move paddle left" disabled>←</button>
-        <button type="button" data-move="1" aria-label="Move paddle right" disabled>→</button>
-        <button id="brick-play" type="button" disabled>Play</button>
-        <button id="brick-reset" type="button" disabled>Reset</button>
-      </div>
-      <p id="brick-status" role="status">Ready to play.</p>
-    </aside>
+    <button class="community-monitor" type="button" aria-label="Explore the community monitor">
+      <canvas width="132" height="90" aria-hidden="true"></canvas>
+      <span class="monitor-bubble" aria-hidden="true">click me</span>
+    </button>
   </div>
   <div class="findings-forecast">
     <h3>What I expect for software development</h3>
