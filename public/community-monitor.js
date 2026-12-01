@@ -220,7 +220,6 @@
     if(visible && !document.hidden) frame=requestAnimationFrame(tick);
   }
   monitor.addEventListener('click',()=>{
-    monitor.querySelector('.monitor-bubble').hidden=true;
     if(index===0) { age=dwell; }
     else { activated=true; actionAge=reducedMotion.matches?actionTime:0; age=0; }
     draw();

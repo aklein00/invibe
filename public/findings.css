@@ -56,32 +56,6 @@
   border-radius: 13.6% / 20%;
   image-rendering: pixelated;
 }
-.monitor-bubble {
-  position: absolute;
-  top: 0;
-  right: 2%;
-  padding: .2em .65em;
-  background: #fff9e9;
-  color: var(--ink);
-  border: 2px solid currentColor;
-  border-radius: 48% 42% 45% 36%;
-  box-shadow: 2px 2px var(--ink);
-  transform: rotate(5deg);
-  font: italic bold 1rem/1.45 Georgia, serif;
-}
-.monitor-bubble::after {
-  content: "";
-  position: absolute;
-  left: 20%;
-  bottom: -.42em;
-  width: .55em;
-  height: .6em;
-  background: #fff9e9;
-  border: solid currentColor;
-  border-width: 0 0 2px 2px;
-  transform: skew(-21deg) rotate(-22deg);
-}
-
 .platform-examples {
   margin-top: clamp(1.6rem, 4vw, 3rem);
   padding-top: 1rem;
@@ -134,5 +108,4 @@
 @media print {
   #findings { break-inside: auto; }
   .case-study, .platform-card, .community-monitor { break-inside: avoid; }
-  .monitor-bubble { display: none; }
 }
