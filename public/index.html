@@ -12,8 +12,14 @@
 header{border-bottom:1px solid var(--rule)}header .wrap{min-height:4.4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.mark{font:700 1.45rem Georgia,serif;text-decoration:none}.mark span{display:inline-block;width:.52em;height:.52em;margin-right:.4em;background:var(--pink);border-radius:50%}.nav{display:flex;gap:clamp(.65rem,2vw,1.7rem);flex-wrap:wrap}.nav a{text-decoration:none;text-underline-offset:.3rem}.nav a:hover{text-decoration:underline}
 .hero{padding:clamp(1.5rem,5vw,5rem) 0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:clamp(.8rem,4vw,4.2rem)}.art{margin:0;min-width:0}.art img{display:block;width:100%;height:auto;object-fit:contain}.section-art{display:block;width:100%;max-width:24rem;height:auto;margin:1.25rem 0}
 .hero-copy{padding:.5rem 0}.tag{display:inline-block;background:var(--acid);border:1px solid var(--ink);padding:.42rem .62rem;transform:rotate(-3deg)}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:.94;letter-spacing:-.062em}h1{font-size:clamp(2.5rem,5.55vw,5.9rem);margin:.17em 0 .15em}h2{font-size:clamp(2.45rem,6vw,5.3rem);margin:.16em 0 .28em}p{max-width:39ch}.intro{font:clamp(1.15rem,2.2vw,1.65rem)/1.3 Georgia,serif}.button{display:inline-flex;gap:.8rem;align-items:center;min-height:44px;margin-top:.6rem;padding:.55rem .85rem;background:var(--acid);border:1px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none}.button:hover{background:#fff}.button span{font-size:1.35em}
-section{scroll-margin-top:1.5rem}.sequence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)}.panel{padding:clamp(1.3rem,4vw,3.6rem);border-bottom:1px solid var(--ink);min-width:0;position:relative}.panel:nth-child(odd){border-right:1px solid var(--ink)}.panel:first-child{background:#e6e2d8}.panel:nth-child(4){background:var(--acid)}.slot{min-height:5rem;margin:1.3rem 0 0;padding:1rem;border:1px dashed var(--ink);background:#fcfaf3;display:grid;align-content:center}.slot strong{font-size:.86rem}.slot small{font-size:.8rem}.n{background:var(--ink);color:white;display:inline-block;padding:.36rem .55rem;transform:rotate(-4deg)}.panel:nth-child(2) .n{background:var(--pink);color:var(--ink)}.foot{display:flex;justify-content:space-between;gap:1rem;padding:1.6rem 0}.foot a{text-underline-offset:.3rem}
-@media(max-width:660px){.hero{grid-template-columns:1fr}.hero-copy{grid-row:1}.hero h1{font-size:clamp(2.6rem,10.2vw,4.5rem)}.art img{max-height:25rem}.sequence{grid-template-columns:1fr}.panel:nth-child(odd){border-right:0}.nav{letter-spacing:.06em}.foot{flex-wrap:wrap}}
+section{scroll-margin-top:1.5rem}.sequence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ink)}.panel{padding:clamp(1.3rem,4vw,3.6rem);border-bottom:1px solid var(--ink);min-width:0;position:relative}.panel:first-child{background:#e6e2d8}.panel:nth-child(4){background:var(--acid)}.slot{min-height:5rem;margin:1.3rem 0 0;padding:1rem;border:1px dashed var(--ink);background:#fcfaf3;display:grid;align-content:center}.slot strong{font-size:.86rem}.slot small{font-size:.8rem}.n{background:var(--ink);color:white;display:inline-block;padding:.36rem .55rem;transform:rotate(-4deg)}.panel:nth-child(2) .n{background:var(--pink);color:var(--ink)}.foot{display:flex;justify-content:space-between;gap:1rem;padding:1.6rem 0}.foot a{text-underline-offset:.3rem}
+.opening,#references{grid-column:1 / -1}
+.opening-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(1.5rem,4vw,3.5rem)}
+.opening-copy h3{margin:0 0 .65rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.opening-copy p{margin:0;max-width:58ch}.opening-copy .question{font:clamp(1.4rem,2.45vw,2.1rem)/1.2 Georgia,serif}
+.opening-thesis{border-left:1px solid var(--rule);padding-left:clamp(1rem,3vw,2.5rem)}
+#findings{border-right:1px solid var(--ink)}
+@media(max-width:660px){.hero{grid-template-columns:1fr}.hero-copy{grid-row:1}.hero h1{font-size:clamp(2.6rem,10.2vw,4.5rem)}.art img{max-height:25rem}.sequence,.opening-copy{grid-template-columns:1fr}#findings{border-right:0}.opening-thesis{border-left:0;border-top:1px solid var(--rule);padding:1.5rem 0 0}.nav{letter-spacing:.06em}.foot{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.nav,.button,.foot a,.skip{display:none}.hero{padding:1rem 0;grid-template-columns:1fr 1fr}.art img{max-height:2.5in}h1{font-size:37pt}.panel{break-inside:avoid}body{background:#fff}}
 </style></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
@@ -21,9 +27,22 @@ section{scroll-margin-top:1.5rem}.sequence{display:grid;grid-template-columns:re
 <main id="main" class="wrap">
 <div class="hero"><figure class="art">
 <img src="/art/build-the-level.webp" width="724" height="724" fetchpriority="high" alt="Several hands build a game level together, drawing a bridge beneath a pink star."></figure>
-<div class="hero-copy"><span class="tag">Digital Cultures · Final presentation</span><h1>Vibecoding<br> for Community</h1><p class="intro">A five-minute presentation about creative software, games, and the communities that gather around them.</p><a class="button" href="#hook">View the outline <span aria-hidden="true">↘</span></a></div></div>
+<div class="hero-copy"><span class="tag">Digital Cultures · Final presentation</span><h1>Vibecoding<br> for Community</h1><p class="intro">A five-minute presentation about creative software, games, and the communities that gather around them.</p><a class="button" href="#hook">Read the opening <span aria-hidden="true">↘</span></a></div></div>
 <div class="sequence">
-<section class="panel" id="hook"><span class="n">01 / Opening</span><h2>Opening</h2><p>Introduce the question and why it matters.</p><div class="slot"><strong>Opening visual placeholder</strong><small>No video embedded.</small></div></section>
+<section class="panel opening" id="hook">
+  <span class="n">01 / Opening</span>
+  <h2>Opening</h2>
+  <div class="opening-copy">
+    <div>
+      <h3>Central question</h3>
+      <p class="question">Can AI-assisted software development allow digital communities to create and govern their own spaces rather than depending on larger platforms?</p>
+    </div>
+    <div class="opening-thesis">
+      <h3>Working thesis</h3>
+      <p>By lowering the technical barriers to software development, vibe coding may allow smaller communities to create games, tools, and digital gathering spaces that reflect their own interests and identities. Historical examples of participatory culture and decentralized activism suggest how these communities might develop and sustain themselves. However, creating software does not necessarily give its users control over the platforms, infrastructure, or decisions that shape their participation.</p>
+    </div>
+  </div>
+</section>
 <section class="panel" id="findings"><span class="n">02 / Evidence</span><h2>Findings</h2><p>Make room for one or two findings and their evidence.</p><img class="section-art" src="/art/your-turn.webp" width="712" height="724" loading="lazy" alt="One player passes a controller with a pink star to another."><div class="slot"><strong>Finding and supporting source</strong><small>Evidence, visual, or example goes here.</small></div></section>
 <section class="panel" id="actions"><span class="n">03 / Next steps</span><h2>Action plan</h2><p>Separate what I can do from what I’d recommend to others.</p><img class="section-art" src="/art/take-a-tab.webp" width="723" height="724" loading="lazy" alt="Neighbors pin up a game-night flyer and take a tear-off invitation."><div class="slot"><strong>My actions · Suggestions for others</strong><small>One or two in each category.</small></div></section>
 <section class="panel" id="references"><span class="n">04 / Reading</span><h2>References</h2><p>Keep sources visible for anyone who wants to read more.</p><div class="slot"><strong>Reference list placeholder</strong><small>Full citations and links go here.</small></div></section>
